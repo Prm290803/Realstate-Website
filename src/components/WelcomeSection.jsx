@@ -33,7 +33,7 @@ const WelcomeSection = () => {
   }, []);
 
   return (
-    <section id="overview" ref={sectionRef} className="relative min-h-screen bg-[#f4efe8] px-6 py-28 text-[#231813] md:px-12 lg:px-24">
+    <section id="overview" ref={sectionRef} className="relative min-h-screen bg-[#f4efe8] px-5 py-20 text-[#231813] sm:px-6 md:px-12 md:py-24 lg:px-24 lg:py-28">
       <div className="absolute inset-0 opacity-[0.04]">
         <div
           className="absolute inset-0"
@@ -57,13 +57,13 @@ const WelcomeSection = () => {
             <span className="text-sm uppercase tracking-[0.3em] text-[#7b6242]">Project Overview</span>
           </div>
 
-          <h2 className="text-4xl font-light leading-tight md:text-6xl">
+          <h2 className="text-3xl font-light leading-tight sm:text-4xl md:text-6xl">
             One project.
             <br />
             <span className="font-medium text-[#8b6d43]">Clearer story.</span>
           </h2>
 
-          <p className="mt-6 max-w-xl text-base leading-7 text-[#5b4a3e]">{project.overview}</p>
+          <p className="mt-6 max-w-xl text-sm leading-7 text-[#5b4a3e] sm:text-base">{project.overview}</p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             <div className="rounded-2xl border border-[#cbb79c] bg-white/60 p-5">
@@ -80,7 +80,7 @@ const WelcomeSection = () => {
             <p className="mb-4 text-xs uppercase tracking-[0.35em] text-[#8b6d43]">Quick Connectivity</p>
             <div className="space-y-3">
               {connectivity.map((item) => (
-                <div key={item.title} className="flex items-center justify-between border-b border-[#d6c7b3] pb-3 text-sm">
+                <div key={item.title} className="flex flex-col gap-1 border-b border-[#d6c7b3] pb-3 text-sm sm:flex-row sm:items-center sm:justify-between">
                   <span className="text-[#5b4a3e]">{item.title}</span>
                   <span className="font-medium text-[#231813]">{item.value}</span>
                 </div>
@@ -93,10 +93,10 @@ const WelcomeSection = () => {
           <div className="relative">
             <div className="absolute -inset-4 border border-[#cbb79c]/80" />
             <div className="welcome-image overflow-hidden rounded-[2rem] shadow-2xl">
-              <img src={project.overviewImage} alt={`${project.name} overview`} className="h-[560px] w-full object-cover" />
+              <img src={project.overviewImage} alt={`${project.name} overview`} className="h-[320px] w-full object-cover sm:h-[420px] md:h-[520px] lg:h-[560px]" />
             </div>
             <motion.div
-              className="absolute -bottom-6 right-6 rounded-2xl border border-[#cbb79c] bg-[#231813] px-6 py-4 text-white shadow-xl"
+              className="mt-5 rounded-2xl border border-[#cbb79c] bg-[#231813] px-5 py-4 text-white shadow-xl md:absolute md:-bottom-6 md:right-6 md:mt-0 md:px-6"
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.4 }}

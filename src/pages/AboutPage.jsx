@@ -30,7 +30,7 @@ const principles = [
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-[#f5efe6] text-[#221712]">
-      <section className="relative overflow-hidden px-6 py-10 md:px-12 lg:px-24">
+      <section className="relative overflow-hidden px-5 py-8 sm:px-6 md:px-12 md:py-10 lg:px-24">
         <div className="absolute inset-0 opacity-[0.04]">
           <div
             className="h-full w-full"
@@ -43,7 +43,7 @@ export default function AboutPage() {
         </div>
 
         <div className="relative z-10">
-          <Link to="/" className="inline-flex items-center gap-3 text-sm uppercase tracking-[0.25em] text-[#8a6b43] transition hover:gap-4">
+          <Link to="/" className="inline-flex items-center gap-3 text-xs uppercase tracking-[0.2em] text-[#8a6b43] transition hover:gap-4 sm:text-sm sm:tracking-[0.25em]">
             <ArrowLeft size={16} />
             Back to Home
           </Link>
@@ -51,7 +51,7 @@ export default function AboutPage() {
           <div className="mt-16 grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <p className="mb-4 text-sm uppercase tracking-[0.42em] text-[#8a6b43]">About the Project</p>
-              <h1 className="max-w-4xl text-5xl font-light leading-[0.92] tracking-[-0.05em] md:text-7xl">
+              <h1 className="max-w-4xl text-4xl font-light leading-[0.92] tracking-[-0.05em] sm:text-5xl md:text-7xl">
                 A different page
                 <span className="block text-[#8a6b43]">for the story behind {project.name}.</span>
               </h1>
@@ -77,7 +77,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="px-6 py-10 md:px-12 lg:px-24">
+      <section className="px-5 py-10 sm:px-6 md:px-12 lg:px-24">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-12">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -88,7 +88,7 @@ export default function AboutPage() {
             <img
               src={project.overviewImage}
               alt={project.name}
-              className="h-[560px] w-full object-cover"
+              className="h-[300px] w-full object-cover sm:h-[420px] md:h-[560px]"
             />
           </motion.div>
 
@@ -118,11 +118,11 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="px-6 py-16 md:px-12 lg:px-24">
+      <section className="px-5 py-14 sm:px-6 md:px-12 md:py-16 lg:px-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 max-w-3xl">
             <p className="mb-4 text-sm uppercase tracking-[0.35em] text-[#8a6b43]">Design Principles</p>
-            <h2 className="text-4xl font-light md:text-6xl">How the project is intended to be understood.</h2>
+            <h2 className="text-3xl font-light sm:text-4xl md:text-6xl">How the project is intended to be understood.</h2>
           </div>
 
           <div className="grid gap-5 md:grid-cols-2">
@@ -143,7 +143,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-[#221712] px-6 py-18 text-white md:px-12 lg:px-24">
+      <section className="bg-[#221712] px-5 py-16 text-white sm:px-6 md:px-12 lg:px-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex items-center gap-4">
             <Sparkles size={18} className="text-accent-gold" />
@@ -164,7 +164,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="px-6 py-18 md:px-12 lg:px-24">
+      <section className="px-5 py-16 sm:px-6 md:px-12 lg:px-24">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 rounded-[2rem] border border-[#d5c7b3] bg-white/75 px-8 py-10 md:flex-row">
           <div>
             <p className="text-xs uppercase tracking-[0.3em] text-[#8a6b43]">Next</p>

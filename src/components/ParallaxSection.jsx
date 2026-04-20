@@ -30,7 +30,7 @@ const ParallaxSection = () => {
   }, []);
 
   return (
-    <section ref={sectionRef} className="relative h-[80vh] overflow-hidden">
+    <section ref={sectionRef} className="relative h-[65vh] min-h-[420px] overflow-hidden md:h-[80vh]">
       <div className="absolute inset-0">
         <img
           src={project.locationImage}
@@ -39,14 +39,14 @@ const ParallaxSection = () => {
         />
         <div className="absolute inset-0 bg-linear-to-t from-primary-dark via-black/50 to-transparent"></div>
       </div>
-      <div ref={textRef} className="relative h-full flex flex-col justify-center items-center text-center px-4">
+      <div ref={textRef} className="relative flex h-full flex-col items-center justify-center px-5 text-center sm:px-6">
         <div className="overflow-hidden">
-          <h2 className="text-6xl md:text-8xl lg:text-9xl font-light text-white tracking-tighter">
+          <h2 className="text-4xl font-light text-white tracking-tighter sm:text-6xl md:text-8xl lg:text-9xl">
             WELL CONNECTED
           </h2>
         </div>
-        <div className="overflow-hidden mt-[-1rem] md:mt-[-2rem]">
-          <h2 className="text-6xl md:text-8xl lg:text-9xl font-medium text-white tracking-tighter">
+        <div className="mt-[-0.35rem] overflow-hidden sm:mt-[-1rem] md:mt-[-2rem]">
+          <h2 className="text-4xl font-medium text-white tracking-tighter sm:text-6xl md:text-8xl lg:text-9xl">
             YET CALM
           </h2>
         </div>

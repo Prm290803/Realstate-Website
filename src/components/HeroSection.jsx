@@ -46,10 +46,10 @@ const HeroSection = () => {
         <img src={project.heroImage} alt={project.name} className="parallax-bg h-full w-full object-cover scale-105" />
       </div>
 
-      <div className="relative z-30 px-6 pt-8 md:px-12 lg:px-24">
-        <div ref={navRef} className="flex flex-wrap justify-between gap-6 border-b border-white/10 pb-6 text-sm tracking-[0.2em] text-gray-200/80 uppercase">
+      <div className="relative z-30 px-5 pt-6 sm:px-6 md:px-12 lg:px-24">
+        <div ref={navRef} className="flex flex-col gap-4 border-b border-white/10 pb-5 text-[11px] tracking-[0.18em] text-gray-200/80 uppercase sm:text-sm md:flex-row md:flex-wrap md:items-center md:justify-between md:gap-6 md:pb-6 md:tracking-[0.2em]">
           <div className="font-medium text-white">{project.name}</div>
-          <div className="flex flex-wrap justify-end gap-5">
+          <div className="flex flex-wrap gap-x-4 gap-y-3 md:justify-end md:gap-5">
             {navItems.map((item) =>
               item.internal ? (
                 <Link key={item.name} to={item.href} className="transition-colors hover:text-accent-gold">
@@ -65,37 +65,37 @@ const HeroSection = () => {
         </div>
       </div>
 
-      <div className="relative z-30 flex min-h-[calc(100vh-88px)] items-center px-6 md:px-12 lg:px-24">
+      <div className="relative z-30 flex min-h-[calc(100vh-84px)] items-center px-5 pb-18 pt-12 sm:px-6 md:min-h-[calc(100vh-88px)] md:px-12 md:pb-16 md:pt-0 lg:px-24">
         <div className="max-w-6xl">
           <div ref={textRef}>
-            <p className="mb-6 text-sm uppercase tracking-[0.45em] text-accent-gold">{project.tag}</p>
-            <h1 className="text-[15vw] leading-[0.85] font-light tracking-[-0.06em] text-white md:text-[6vw]">
+            <p className="mb-5 text-[11px] uppercase tracking-[0.32em] text-accent-gold sm:text-sm sm:tracking-[0.45em]">{project.tag}</p>
+            <h1 className="max-w-[11ch] text-[clamp(3.7rem,15vw,7rem)] leading-[0.9] font-light tracking-[-0.06em] text-white md:max-w-none md:text-[6vw]">
               {project.headline[0]}
             </h1>
-            <h1 className="mt-[-1rem] text-[15vw] leading-[0.85] font-semibold tracking-[-0.06em] text-white md:mt-[-2rem] md:ml-[12%] md:text-[6vw]">
+            <h1 className="mt-[-0.45rem] text-[clamp(3.7rem,15vw,7rem)] leading-[0.9] font-semibold tracking-[-0.06em] text-white sm:mt-[-0.7rem] md:mt-[-2rem] md:ml-[12%] md:text-[6vw]">
               <span className="bg-gradient-to-r from-white via-accent-gold to-white bg-clip-text text-transparent">
                 {project.headline[1]}
               </span>
             </h1>
-            <p className="mt-8 max-w-2xl text-base leading-7 text-gray-300 md:text-lg">{project.subheadline}</p>
+            <p className="mt-6 max-w-2xl text-sm leading-6 text-gray-300 sm:text-base sm:leading-7 md:mt-8 md:text-lg">{project.subheadline}</p>
           </div>
 
-          <div ref={ctaRef} className="mt-12 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-            <div className="flex flex-wrap gap-6 text-sm text-gray-300">
+          <div ref={ctaRef} className="mt-10 flex flex-col gap-8 md:mt-12 md:flex-row md:items-end md:justify-between">
+            <div className="grid gap-4 text-sm text-gray-300 sm:grid-cols-2 sm:gap-6">
               <div className="border-l-2 border-accent-gold pl-4">
-                <p className="uppercase tracking-[0.3em] text-gray-400">Location</p>
+                <p className="text-[11px] uppercase tracking-[0.24em] text-gray-400 sm:tracking-[0.3em]">Location</p>
                 <p className="mt-1 text-white">{project.location}</p>
               </div>
               <div className="border-l-2 border-accent-gold pl-4">
-                <p className="uppercase tracking-[0.3em] text-gray-400">Project Status</p>
+                <p className="text-[11px] uppercase tracking-[0.24em] text-gray-400 sm:tracking-[0.3em]">Project Status</p>
                 <p className="mt-1 text-white">{project.year}</p>
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
               <motion.a
                 href="#scheme"
-                className="rounded-full border border-accent-gold bg-accent-gold/15 px-8 py-4 text-sm font-medium tracking-[0.18em] text-white uppercase backdrop-blur-md"
+                className="rounded-full border border-accent-gold bg-accent-gold/15 px-6 py-3.5 text-center text-xs font-medium tracking-[0.16em] text-white uppercase backdrop-blur-md sm:px-8 sm:py-4 sm:text-sm sm:tracking-[0.18em]"
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.98 }}
               >
@@ -104,7 +104,7 @@ const HeroSection = () => {
               <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.98 }}>
                 <Link
                   to="/apartments"
-                  className="inline-flex rounded-full border border-white/20 px-8 py-4 text-sm tracking-[0.18em] text-white uppercase transition-colors hover:border-accent-gold hover:text-accent-gold"
+                  className="inline-flex w-full justify-center rounded-full border border-white/20 px-6 py-3.5 text-xs tracking-[0.16em] text-white uppercase transition-colors hover:border-accent-gold hover:text-accent-gold sm:w-auto sm:px-8 sm:py-4 sm:text-sm sm:tracking-[0.18em]"
                 >
                   Explore Units
                 </Link>
@@ -114,7 +114,7 @@ const HeroSection = () => {
         </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 z-30 flex -translate-x-1/2 flex-col items-center gap-2 opacity-60">
+      <div className="absolute bottom-6 left-1/2 z-30 hidden -translate-x-1/2 flex-col items-center gap-2 opacity-60 md:flex">
         <span className="text-[10px] tracking-[0.35em] text-white uppercase">Scroll</span>
         <div className="h-16 w-px bg-white/50" />
       </div>

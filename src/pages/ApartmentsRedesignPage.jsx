@@ -59,20 +59,20 @@ export default function ApartmentsRedesignPage() {
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,7,10,0.35),rgba(5,7,10,0.88)_55%,#0c0f12_100%)]" />
         </div>
 
-        <div className="relative z-10 px-6 py-10 md:px-12 lg:px-24">
-          <Link to="/" className="inline-flex items-center gap-3 text-sm uppercase tracking-[0.25em] text-accent-gold transition hover:gap-4">
+        <div className="relative z-10 px-5 py-8 sm:px-6 md:px-12 md:py-10 lg:px-24">
+          <Link to="/" className="inline-flex items-center gap-3 text-xs uppercase tracking-[0.2em] text-accent-gold transition hover:gap-4 sm:text-sm sm:tracking-[0.25em]">
             <ArrowLeft size={16} />
             Back to Home
           </Link>
 
-          <div className="mt-16 grid items-end gap-10 lg:grid-cols-12">
+          <div className="mt-12 grid items-end gap-8 md:mt-16 md:gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <p className="mb-4 text-sm uppercase tracking-[0.45em] text-accent-gold">{project.name} Residences</p>
-              <h1 className="max-w-4xl text-5xl font-light leading-[0.95] tracking-[-0.05em] md:text-7xl lg:text-[6rem]">
+              <p className="mb-4 text-xs uppercase tracking-[0.28em] text-accent-gold sm:text-sm sm:tracking-[0.45em]">{project.name} Residences</p>
+              <h1 className="max-w-4xl text-4xl font-light leading-[0.95] tracking-[-0.05em] sm:text-5xl md:text-7xl lg:text-[6rem]">
                 Apartments designed to feel calmer,
                 <span className="block text-accent-gold">clearer, and more premium.</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-base leading-7 text-white/70">
+              <p className="mt-5 max-w-2xl text-sm leading-7 text-white/70 sm:text-base">
                 This page is rebuilt as a premium selector instead of a technical dashboard. Buyers can compare unit types, review mood and pricing, and understand the layouts without fighting a noisy floor-plan interface.
               </p>
             </div>
@@ -89,7 +89,7 @@ export default function ApartmentsRedesignPage() {
         </div>
       </section>
 
-      <section className="sticky top-0 z-20 border-y border-white/8 bg-[#0c0f12]/85 px-6 py-4 backdrop-blur-xl md:px-12 lg:px-24">
+      <section className="sticky top-0 z-20 border-y border-white/8 bg-[#0c0f12]/85 px-5 py-4 backdrop-blur-xl sm:px-6 md:px-12 lg:px-24">
         <div className="flex flex-wrap gap-3">
           {apartmentTypes.map((unit) => (
             <motion.button
@@ -112,7 +112,7 @@ export default function ApartmentsRedesignPage() {
         </div>
       </section>
 
-      <section className="px-6 py-16 md:px-12 lg:px-24">
+      <section className="px-5 py-14 sm:px-6 md:px-12 md:py-16 lg:px-24">
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-12">
           <motion.div
             key={`${selectedUnit}-gallery`}
@@ -122,14 +122,14 @@ export default function ApartmentsRedesignPage() {
             className="lg:col-span-7"
           >
             <div className="relative overflow-hidden rounded-[2rem] border border-white/10">
-              <img src={currentUnit.images[selectedImage]} alt={currentUnit.title} className="h-[520px] w-full object-cover" />
+              <img src={currentUnit.images[selectedImage]} alt={currentUnit.title} className="h-[300px] w-full object-cover sm:h-[420px] md:h-[520px]" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
-              <div className="absolute bottom-0 left-0 right-0 flex flex-wrap items-end justify-between gap-6 p-8">
+              <div className="absolute bottom-0 left-0 right-0 flex flex-wrap items-end justify-between gap-4 p-5 sm:gap-6 sm:p-8">
                 <div>
                   <p className="text-xs uppercase tracking-[0.35em] text-accent-gold">{currentUnit.subtitle}</p>
-                  <h2 className="mt-3 text-3xl font-light md:text-5xl">{currentUnit.title}</h2>
+                  <h2 className="mt-2 text-2xl font-light sm:mt-3 sm:text-3xl md:text-5xl">{currentUnit.title}</h2>
                 </div>
-                <div className="rounded-2xl border border-white/15 bg-black/35 px-5 py-4 backdrop-blur-md">
+                <div className="rounded-2xl border border-white/15 bg-black/35 px-4 py-3 backdrop-blur-md sm:px-5 sm:py-4">
                   <p className="text-xs uppercase tracking-[0.28em] text-white/45">Starting Price</p>
                   <p className="mt-2 text-2xl font-light text-accent-gold">{currentUnit.price}</p>
                 </div>
@@ -145,7 +145,7 @@ export default function ApartmentsRedesignPage() {
                     selectedImage === index ? 'border-accent-gold' : 'border-white/10 opacity-70 hover:opacity-100'
                   }`}
                 >
-                  <img src={img} alt={`${currentUnit.title} view ${index + 1}`} className="h-28 w-full object-cover" />
+                  <img src={img} alt={`${currentUnit.title} view ${index + 1}`} className="h-20 w-full object-cover sm:h-28" />
                 </button>
               ))}
             </div>
@@ -166,7 +166,7 @@ export default function ApartmentsRedesignPage() {
 
               <p className="mt-6 text-base leading-7 text-white/70">{currentUnit.description}</p>
 
-              <div className="mt-8 grid grid-cols-2 gap-4">
+              <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {[
                   { icon: <Maximize2 size={18} />, value: currentUnit.size, label: 'Area Range' },
                   { icon: <BedDouble size={18} />, value: `${currentUnit.bedrooms}`, label: 'Bedrooms' },
@@ -197,7 +197,7 @@ export default function ApartmentsRedesignPage() {
         </div>
       </section>
 
-      <section className="px-6 py-4 md:px-12 lg:px-24">
+      <section className="px-5 py-4 sm:px-6 md:px-12 lg:px-24">
         <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-12">
           <div className="rounded-[2rem] border border-white/10 bg-[linear-gradient(135deg,#131920,#0f1318)] p-8 lg:col-span-7">
             <div className="flex items-center gap-3">
@@ -234,7 +234,7 @@ export default function ApartmentsRedesignPage() {
         </div>
       </section>
 
-      <section className="px-6 py-16 md:px-12 lg:px-24">
+      <section className="px-5 py-14 sm:px-6 md:px-12 md:py-16 lg:px-24">
         <div className="mx-auto max-w-7xl rounded-[2.4rem] border border-white/10 bg-[#f2ece3] p-8 text-[#1d140f] md:p-10">
           <div className="grid items-start gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
@@ -281,7 +281,7 @@ export default function ApartmentsRedesignPage() {
         </div>
       </section>
 
-      <section className="px-6 pb-24 pt-8 md:px-12 lg:px-24">
+      <section className="px-5 pb-20 pt-8 sm:px-6 md:px-12 md:pb-24 lg:px-24">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 rounded-[2rem] border border-accent-gold/20 bg-[linear-gradient(135deg,rgba(198,168,125,0.12),rgba(198,168,125,0.03))] px-8 py-10 text-center md:flex-row md:text-left">
           <div>
             <p className="text-xs uppercase tracking-[0.35em] text-accent-gold">Next Step</p>

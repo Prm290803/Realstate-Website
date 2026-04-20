@@ -12,8 +12,8 @@ const perks = [
 
 const PerksSection = () => {
   return (
-    <section className="min-h-screen bg-white text-primary-dark py-32 px-8 md:px-16 lg:px-24">
-      <div className="grid grid-cols-12 gap-12">
+    <section className="min-h-screen bg-white px-5 py-20 text-primary-dark sm:px-6 md:px-12 md:py-24 lg:px-24 lg:py-32">
+      <div className="grid grid-cols-12 gap-10 lg:gap-12">
         <div className="col-span-12 md:col-span-5">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -24,7 +24,7 @@ const PerksSection = () => {
               <div className="w-12 h-px bg-accent-gold"></div>
               <span className="text-accent-gold text-sm tracking-wider">THE PERKS OF LIVING</span>
             </div>
-            <h2 className="text-5xl md:text-6xl font-light text-primary-dark leading-tight">
+            <h2 className="text-3xl font-light leading-tight text-primary-dark sm:text-5xl md:text-6xl">
               Built for project
               <br />
               presentation and conversion
@@ -59,12 +59,12 @@ const PerksSection = () => {
             <img
               src={project.masterplanImage}
               alt={`${project.name} project view`}
-              className="w-full h-[600px] object-cover"
+              className="h-[320px] w-full object-cover sm:h-[440px] md:h-[600px]"
             />
             <div className="absolute inset-0 bg-linear-to-t from-white/20 via-transparent to-transparent"></div>
           </motion.div>
           <motion.div 
-            className="absolute -bottom-6 -left-6 backdrop-blur-xl bg-white/90 rounded-xl p-5 shadow-xl max-w-[250px]"
+            className="mt-5 max-w-[280px] rounded-xl bg-white/90 p-5 shadow-xl backdrop-blur-xl md:absolute md:-bottom-6 md:-left-6 md:mt-0 md:max-w-[250px]"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
